@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Grocery App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Grocery List</h1>
+
+    <form id="itemForm">
+      <input type="text" id="name" placeholder="Item Name" required>
+      <input type="number" id="quantity" placeholder="Quantity" required>
+      <input type="date" id="date" required>
+      <input type="text" id="reminder" placeholder="Reminder">
+      <button type="submit">Add</button>
+    </form>
+
+    <table id="itemsTable">
+<thead>
+  <tr>
+    <th>#</th> <th>Name</th>
+    <th>Quantity</th>
+    <th>Date</th>
+    <th>Reminder</th>
+    <th>Actions</th>
+  </tr>
+</thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

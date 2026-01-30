@@ -1,0 +1,106 @@
+/* style.css */
+
+/* Global Page Layout */
+body {
+    background-color: #f1f5f9 !important;
+    font-family: 'Segoe UI', system-ui, sans-serif !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    padding: 50px 20px !important;
+    margin: 0 !important;
+}
+
+/* THE FORM (Bigger and Professional) */
+#itemForm {
+    background: #ffffff !important;
+    padding: 30px !important;
+    border-radius: 12px !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05) !important;
+    display: flex !important;
+    gap: 15px !important;
+    width: 100% !important;
+    max-width: 1100px !important;
+    margin-bottom: 80px !important; /* Huge gap */
+}
+
+#itemForm input {
+    height: 50px !important;
+    padding: 0 15px !important;
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 8px !important;
+    flex: 1 !important;
+}
+
+#itemForm button {
+    background-color: #4f46e5 !important;
+    color: white !important;
+    padding: 0 30px !important;
+    border-radius: 8px !important;
+    height: 50px !important;
+    font-weight: bold !important;
+    border: none !important;
+    cursor: pointer !important;
+}
+
+/* THE TABLE (Fixes the Dark Line Break) */
+#itemsTable {
+    width: 100% !important;
+    max-width: 1100px !important;
+    border-collapse: collapse !important;
+    background: white !important;
+    border-radius: 12px !important;
+    overflow: hidden !important;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1) !important;
+}
+
+thead {
+    background-color: transparent !important; /* Removed Navy Background */
+    border-bottom: 2px solid #e2e8f0 !important; /* Clean line instead */
+}
+
+th {
+    padding: 20px !important;
+    text-align: left !important;
+    color: #000000 !important; /* Header Text is now Black */
+    font-size: 13px !important;
+    text-transform: uppercase !important;
+    font-weight: 700 !important;
+    background-color: #ffffff !important; /* White Background */
+}
+
+td {
+    padding: 15px 20px !important;
+    border-bottom: 1px solid #f1f5f9 !important;
+    color: #334155 !important;
+    font-size: 15px !important;
+}
+
+/* ACTIONS COLUMN (Aligning Update/Delete) */
+td:last-child {
+    display: flex !important;
+    gap: 10px !important;
+    white-space: nowrap !important;
+}
+
+/* Update Button */
+td button:first-of-type {
+    background-color: #10b981 !important;
+    color: white !important;
+    border: none !important;
+    padding: 8px 16px !important;
+    border-radius: 6px !important;
+    font-weight: 600 !important;
+    cursor: pointer !important;
+}
+
+/* Delete Button */
+td button:last-of-type {
+    background-color: #ef4444 !important;
+    color: white !important;
+    border: none !important;
+    padding: 8px 16px !important;
+    border-radius: 6px !important;
+    font-weight: 600 !important;
+    cursor: pointer !important;
+}
